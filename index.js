@@ -14,8 +14,8 @@ const client = new Client({
 });
 
 const TOKEN = process.env.DISCORD_TOKEN;
-const CARGO_VERIFICADO = "COLOQUE_O_ID_DO_CARGO";
-const CANAL_LOGS = "COLOQUE_O_ID_DO_CANAL_DE_LOGS";
+const CARGO_VERIFICADO = "1579024318724186214";
+const CANAL_LOGS = "1576883686891061339";
 
 client.once("ready", () => {
   console.log(`Bot conectado: ${client.user.tag}`);
